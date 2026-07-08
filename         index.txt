@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>My Website</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Hello!</h1>
+
+<p>My first website.</p>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>Export message
